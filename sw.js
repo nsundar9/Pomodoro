@@ -4,10 +4,10 @@ const CDN_CACHE     = 'pomodoro-cdn-'   + CACHE_VERSION;
 
 // App shell — pre-cached at install time
 const PRECACHE_SHELL = [
-  '/AI/pomodoro-timer/',
-  '/AI/pomodoro-timer/index.html',
-  '/AI/pomodoro-timer/manifest.webmanifest',
-  '/AI/pomodoro-timer/icon.svg',
+  '/Pomodoro/',
+  '/Pomodoro/index.html',
+  '/Pomodoro/manifest.webmanifest',
+  '/Pomodoro/icon.svg',
 ];
 
 // CDN assets to pre-cache (small-to-medium, versioned/immutable URLs)
@@ -86,7 +86,7 @@ async function networkFirst(request, cacheName) {
     const cached = await cache.match(request);
     if (cached) return cached;
     if (request.mode === 'navigate') {
-      return cache.match('/AI/pomodoro-timer/index.html');
+      return cache.match('/Pomodoro/index.html');
     }
     throw new Error('Offline and no cache for: ' + request.url);
   }
