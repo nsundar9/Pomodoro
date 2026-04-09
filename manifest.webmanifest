@@ -1,0 +1,14 @@
+{
+  "name": "Pomodoro Timer",
+  "short_name": "Pomodoro",
+  "description": "Beautiful Pomodoro timer with task tracking",
+  "start_url": "/AI/pomodoro-timer/",
+  "scope": "/AI/pomodoro-timer/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f43f5e",
+  "theme_color": "#f43f5e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full-bleed background (maskable safe zone: content within central 80%) -->
+  <rect width="512" height="512" fill="#f43f5e"/>
+
+  <!-- Soft ambient glow -->
+  <circle cx="256" cy="280" r="190" fill="#fb923c" opacity="0.3"/>
+
+  <!-- Outer ring track -->
+  <circle cx="256" cy="280" r="160" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="14"/>
+  <!-- Progress arc (~75% complete) -->
+  <path
+    d="M256,120 A160,160 0 1,1 144,396"
+    fill="none" stroke="white" stroke-width="14"
+    stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Clock face -->
+  <circle cx="256" cy="280" r="122" fill="rgba(255,255,255,0.15)"/>
+
+  <!-- Tomato stalk -->
+  <rect x="244" y="78" width="22" height="52" rx="8" fill="#16a34a"/>
+  <!-- Stalk leaf -->
+  <ellipse cx="283" cy="86" rx="22" ry="12" fill="#16a34a" transform="rotate(-35 283 86)"/>
+
+  <!-- Hour hand -->
+  <line x1="256" y1="280" x2="256" y2="190" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <!-- Minute hand -->
+  <line x1="256" y1="280" x2="322" y2="316" stroke="white" stroke-width="9" stroke-linecap="round"/>
+  <!-- Center dot -->
+  <circle cx="256" cy="280" r="11" fill="white"/>
+</svg>
