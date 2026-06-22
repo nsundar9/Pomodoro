@@ -1,0 +1,51 @@
+Subject: Weekly Stock Scan: 2026-06-22
+To: naveensundar1995@gmail.com
+
+TASK 1 — PENNY STOCK SENTIMENT PICK
+
+No defensible pick this week.
+
+Primary feeds (r/pennystocks, r/RobinHoodPennyStocks, r/Shortsqueeze, r/Trakstocks, r/wallstreetbets, ApeWisdom, Tickanalysis, ChartExchange) all returned 403/blocked in this session, so I could not directly verify multi-user, multi-thread sentiment in raw form. Aggregator/secondary sources surfaced the names below; each fails the "sustained, multi-user, no red flags" bar:
+
+- NXXT (NextNRG) ~$0.49, mkt cap ~$78M, ~156.6M shares out, -81% YoY. Negative trend / "Strong Sell" technical from TradingKey; presence is mostly listicle promotion, not organic thread momentum. https://stockanalysis.com/stocks/nxxt/ https://www.tradingkey.com/markets/stocks/nasdaq-nxxt/sentiment
+
+- RIME (Algorhythm Holdings) ~$0.73. Executed a 1:200 reverse split (Feb 2025) and recently announced a pause on capital raises chasing Nasdaq compliance — classic pump-and-dump precursors. Float reported ~2.7M-5.8M shares (illiquid). https://www.stocktitan.net/news/RIME/algorhythm-holdings-announces-date-and-ratio-of-reverse-stock-3nbwzzql71am.html https://stockanalysis.com/stocks/rime/statistics/
+
+- KULR ~$4.78. Touted as a squeeze setup but secondary coverage notes "Reddit data very limited"; last-quarter revenue missed by ~43% (-$28M net loss). Fails the multi-thread test. https://finance.yahoo.com/quote/KULR/
+
+- ATCH ~$0.24. No broad organic sentiment beyond promotional copy.
+
+- SPCE: a different "SPCE" ticker reportedly doubled on accidental retail mis-clicks per AltIndex — anti-signal, not sentiment. https://altindex.com/news/virgin-doubled-spce-ticker
+
+Per the task spec ("If no defensible penny-stock pick exists this week, say so explicitly"), declining to force a pick. Data gap: primary Reddit/Stocktwits feeds inaccessible from this session.
+
+TASK 2 — BIG-CAP WEEKLY SWING WATCHLIST (week of June 22-26, 2026)
+
+1) MU — Micron Technology  ~$1,134 (Jun 18 close; intraday $1,087-$1,155 on Jun 21) https://finance.yahoo.com/quote/MU/
+Direction: volatile either way.
+Catalyst: FQ3 earnings Wed Jun 24 AMC. Consensus ~$19.95 EPS on ~$34.66B revenue; options pricing ~17% move. https://www.tradingkey.com/analysis/stocks/us-stocks/261975340-mu-q3-earnings-preview-june-2026-tradingkey
+Reasoning: HBM capacity reportedly sold out through 2026; gross margin watched to break 80%; "Strong Buy" consensus after 244% YTD rally to $1T+ market cap. https://finance.yahoo.com/markets/stocks/articles/prediction-micron-stock-skyrocket-june-105100758.html
+Risks: priced for perfection — any softness on HBM4 allocations, capex guide, or 2027 commentary triggers sharp gap-down; SK Hynix/Samsung competition pressures margin sustainability.
+
+2) FDX — FedEx  ~$326 (Jun 21 range $324-$331) https://finance.yahoo.com/quote/FDX/
+Direction: up bias.
+Catalyst: FQ4 earnings Tue Jun 23 AMC. Consensus ~$5.91 EPS on $24.18B revenue. Company already raised FY26 adj EPS guide to $19.30-$20.10 (from $17.80-$19.00). https://www.tradingkey.com/analysis/stocks/us-stocks/261975257-fedex-stock-forecast-q4-earnings-preview-network-2-0-freight-spin-off-tradingkey
+Reasoning: 17 of 21 analysts Strong Buy; consensus PT ~$412 (≈ +26% upside). Network 2.0 cost program plus clean post-Jun 1 FedEx Freight spin-off should support beat-and-raise.
+Risks: stock near 52-week high — if guide-raise is fully priced, the print may sell the news; tariff/B2B parcel softness can dent the FY27 setup.
+
+3) CCL — Carnival  ~$30.90 (Jun 21) https://finance.yahoo.com/quote/CCL/
+Direction: up bias, volatile around yield guide.
+Catalyst: FQ2 earnings Tue Jun 23 BMO. Consensus EPS $0.35 on $6.64B revenue; ~85% of 2026 already on the books; customer deposits at record ~$8B; bookings +10% YoY. https://www.tikr.com/blog/carnival-reports-june-23-with-85-of-2026-already-booked-the-yield-guide-is-everything
+Reasoning: 4 straight quarterly beats averaging 25% surprise; Stifel raised PT to $36 and flagged possible full-year yield-guide raise.
+Risks: any soft net-yield commentary hits the entire cruise complex; fuel/FX exposure; cycle-sensitive demand.
+
+MACRO OVERLAY THIS WEEK
+- Tue Jun 23: Conference Board Consumer Confidence (Jun)
+- Thu Jun 25: HIGH-IMPACT — Final Q1 GDP, Initial Jobless Claims (consensus 225K), Advance Durable Goods (consensus +0.2%)
+- Thu Jun 26: May PCE / Core PCE (consensus ~+0.1-0.2% MoM core, ~2.6% YoY)
+https://x.com/marketsday/status/2067898738723713457 https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar
+FOMC met last week (Jun 17-18 under new Chair Warsh) — no rate decision this week. https://www.conference-board.org/research/global-economy-briefs/fomc-preview-june-2026
+
+---
+
+Research digest only, not investment advice. Forum sentiment is unreliable and penny stocks carry severe loss risk.
